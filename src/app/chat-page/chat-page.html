@@ -1,0 +1,29 @@
+<div class="container-fuild d-none d-md-block">
+  <div class="row">
+    <aside class="col-3 bg-light left"><app-side-bar /></aside>
+    <main class="col-6"><app-chat /></main>
+    <aside class="col-3 bg-light right"><app-source-panel /></aside>
+  </div>
+</div>
+
+<!-- Visible only below md (<768px) -->
+<nav class="navbar navbar-light bg-light d-block d-md-none">
+  <button
+    class="navbar-toggler mx-2"
+    type="button"
+    (click)="collapse.toggle()"
+    [attr.aria-expanded]="!isBurgerMenuCollapsed()"
+    aria-controls="collapseMenu"
+  >
+    <span class="navbar-toggler-icon"></span>
+  </button>
+</nav>
+<div
+  #collapse="ngbCollapse"
+  [(ngbCollapse)]="isBurgerMenuCollapsed"
+  [horizontal]="true"
+  class="collapse bg-light"
+>
+  <app-side-bar />
+  <div><app-source-panel /></div>
+</div>

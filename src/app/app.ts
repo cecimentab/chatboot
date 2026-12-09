@@ -1,12 +1,9 @@
 import { Component, signal } from '@angular/core';
-import { RouterOutlet } from '@angular/router';
-
+import { ChatPage } from './chat-page/chat-page';
 @Component({
   selector: 'app-root',
-  imports: [RouterOutlet],
+  imports: [ChatPage],
   templateUrl: './app.html',
-  styleUrl: './app.scss'
+  styleUrl: './app.scss',
 })
-export class App {
-  protected readonly title = signal('chat-boot');
-}
+export class App {}
