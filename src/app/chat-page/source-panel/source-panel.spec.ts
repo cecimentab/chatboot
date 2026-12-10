@@ -1,6 +1,6 @@
 import { ComponentFixture, TestBed } from '@angular/core/testing';
-
 import { SourcePanel } from './source-panel';
+import {provideZonelessChangeDetection} from '@angular/core';
 
 describe('SourcePanel', () => {
   let component: SourcePanel;
@@ -8,7 +8,8 @@ describe('SourcePanel', () => {
 
   beforeEach(async () => {
     await TestBed.configureTestingModule({
-      imports: [SourcePanel]
+      imports: [SourcePanel],
+      providers: [provideZonelessChangeDetection()]
     })
     .compileComponents();
 

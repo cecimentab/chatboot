@@ -1,6 +1,6 @@
 import { ComponentFixture, TestBed } from '@angular/core/testing';
-
 import { SideBar } from './side-bar';
+import {provideZonelessChangeDetection} from '@angular/core';
 
 describe('SideBar', () => {
   let component: SideBar;
@@ -8,7 +8,8 @@ describe('SideBar', () => {
 
   beforeEach(async () => {
     await TestBed.configureTestingModule({
-      imports: [SideBar]
+      imports: [SideBar],
+      providers: [provideZonelessChangeDetection()]
     })
     .compileComponents();
 

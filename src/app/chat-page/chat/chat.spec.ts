@@ -1,6 +1,6 @@
 import { ComponentFixture, TestBed } from '@angular/core/testing';
-
 import { Chat } from './chat';
+import {provideZonelessChangeDetection} from '@angular/core';
 
 describe('Chat', () => {
   let component: Chat;
@@ -8,7 +8,8 @@ describe('Chat', () => {
 
   beforeEach(async () => {
     await TestBed.configureTestingModule({
-      imports: [Chat]
+      imports: [Chat],
+      providers: [provideZonelessChangeDetection()]
     })
     .compileComponents();
 
